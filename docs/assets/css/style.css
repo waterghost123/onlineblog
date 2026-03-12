@@ -1,0 +1,320 @@
+/* 云厂商价格查询网站样式 */
+
+:root {
+  --primary-color: #1976d2;
+  --secondary-color: #424242;
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --bg-light: #f5f5f5;
+  --bg-white: #ffffff;
+  --border-color: #e0e0e0;
+  --text-primary: #212121;
+  --text-secondary: #757575;
+  --shadow: 0 2px 4px rgba(0,0,0,0.1);
+  --shadow-hover: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+/* 筛选器样式 */
+.pricing-filter,
+.ai-config-filter {
+  background: var(--bg-white);
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+
+.filter-group {
+  display: inline-block;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+.filter-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: var(--text-primary);
+}
+
+.filter-group select {
+  padding: 8px 12px;
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+  font-size: 14px;
+  min-width: 120px;
+  cursor: pointer;
+}
+
+.filter-group select:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* 按钮样式 */
+.md-button {
+  display: inline-block;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.md-button--primary {
+  background: var(--primary-color);
+  color: white;
+}
+
+.md-button--primary:hover {
+  background: #1565c0;
+  box-shadow: var(--shadow-hover);
+}
+
+#search-btn,
+#config-search-btn {
+  margin-top: 10px;
+}
+
+/* 价格结果表格 */
+.price-table {
+  overflow-x: auto;
+  margin: 20px 0;
+}
+
+.price-table table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--bg-white);
+  box-shadow: var(--shadow);
+}
+
+.price-table th,
+.price-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.price-table th {
+  background: var(--primary-color);
+  color: white;
+  font-weight: 600;
+}
+
+.price-table tr:hover {
+  background: #f5f5f5;
+}
+
+.price-table .best-price {
+  background: #e8f5e9;
+}
+
+.price-table .best-price:hover {
+  background: #c8e6c9;
+}
+
+.price-table .price {
+  color: var(--success-color);
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.buy-link {
+  display: inline-block;
+  padding: 6px 16px;
+  background: var(--primary-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.buy-link:hover {
+  background: #1565c0;
+}
+
+/* 结果提示 */
+.result-tip {
+  margin-top: 16px;
+  padding: 12px;
+  background: #e3f2fd;
+  border-left: 4px solid var(--primary-color);
+  border-radius: 4px;
+}
+
+.hint {
+  color: var(--text-secondary);
+  font-style: italic;
+  padding: 20px;
+  text-align: center;
+}
+
+/* 推广链接样式 */
+.promotion-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.provider-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: var(--bg-white);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.provider-name {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.provider-link .affiliate-link {
+  padding: 8px 16px;
+  background: var(--success-color);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.provider-link .affiliate-link:hover {
+  background: #388e3c;
+}
+
+/* AI项目分类卡片 */
+.project-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.category-card {
+  padding: 20px;
+  background: var(--bg-white);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-2px);
+}
+
+.category-card h3 {
+  margin: 0 0 10px 0;
+  color: var(--primary-color);
+}
+
+.category-card p {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+/* AI配置卡片 */
+.config-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.config-card {
+  position: relative;
+  padding: 20px;
+  background: var(--bg-white);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.config-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.config-card.recommended {
+  border-color: var(--success-color);
+}
+
+.recommended-badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: var(--success-color);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.config-card h4 {
+  margin: 0 0 10px 0;
+  color: var(--text-primary);
+}
+
+.config-card .description {
+  color: var(--text-secondary);
+  margin-bottom: 15px;
+}
+
+.config-details {
+  background: var(--bg-light);
+  padding: 12px;
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.config-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+}
+
+.config-item .label {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.config-price {
+  font-size: 18px;
+  color: var(--success-color);
+  margin-bottom: 15px;
+}
+
+.config-price strong {
+  font-size: 24px;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .filter-group {
+    display: block;
+    width: 100%;
+    margin-right: 0;
+  }
+  
+  .filter-group select {
+    width: 100%;
+  }
+  
+  .price-table {
+    font-size: 12px;
+  }
+  
+  .price-table th,
+  .price-table td {
+    padding: 8px;
+  }
+}

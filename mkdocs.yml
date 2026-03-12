@@ -1,0 +1,67 @@
+site_name: 云厂商服务器价格查询
+site_description: 浪浪云、腾讯云、阿里云、西部数码、百度智能云服务器价格查询
+site_author: 云厂商推广者
+
+repo_url: https://github.com/example/cloud-pricing
+repo_name: cloud-pricing
+
+copyright: Copyright &copy; 2026 云厂商推广者
+
+nav:
+  - 首页: index.md
+  - 服务器模块:
+    - 服务器价格: server/index.md
+  - AI技术项目:
+    - AI项目: ai-projects/index.md
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - scheme: default
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: 切换到深色模式
+    - scheme: slate
+      primary: blue
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到浅色模式
+  features:
+    - navigation.tabs
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - header.autohide
+  icon:
+    repo: fontawesome/brands/github
+
+extra:
+  analytics:
+    provider: google
+    property: ""
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/example
+
+markdown_extensions:
+  - admonition
+  - codehilite:
+      css_class: highlight
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+
+plugins:
+  - search:
+      lang: zh
+  - markdownextradata
+
+extra_javascript:
+  - assets/js/main.js
+
+extra_css:
+  - assets/css/style.css
